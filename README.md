@@ -1,88 +1,87 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?text=Hey%20I'm%20Lauren!%20🎐&animation=fadeIn&type=waving&color=bae6fd,7dd3fc,38bdf8&height=150&section=header&fontColor=ffffff" />
-</p>
+# Lauren Rodriguez
 
-<div align="center"> 
-  
-## CS + Data Science | Full-Stack Dev 
+**Machine learning · Research software · Full-stack development**  
+New York City &nbsp; / &nbsp; [Portfolio](https://laurenrodriguez.dev) · [LinkedIn](https://www.linkedin.com/in/lauren-erodriguez/) · [Résumé](https://laurenrodriguez.dev/resume/Lauren-Rodriguez-Resume.pdf) · [Email](mailto:laurenrodriguez.dev@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-fbbedf?style=for-the-badge&logo=vercel&logoColor=white)](https://laurenrodriguez.dev)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-91d5f2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/lauren-erodriguez)
-[![Email](https://img.shields.io/badge/Email-f87171?style=for-the-badge&logo=gmail&logoColor=white)](mailto:laurenrodriguez.dev@gmail.com)
+I’m pursuing an **M.S. in Artificial Intelligence & Data Science** at St. John’s University, expected May 2027. I graduated summa cum laude with my B.S. in Computer Science in May 2026.
 
+I like building software that lets people inspect what an automated system did. At Bukhari Lab, that meant giving researchers a chance to review AI-generated material before publication. For a NYC data project, it meant asking what a closed 311 ticket actually tells us about conditions on the street.
 
-</div>
+**Next up** &nbsp; AI/ML Intern at **MS Transverse** · January 2027
 
----
+## Selected projects
 
-## ୨⎯ About Me ⎯୧
-I am a graduate student in the fast track program at St. John's University, pursuing a **Bachelor of Science in Computer Science (2026)** while simultaneously completing my **Master of Science in Data Science (2027)**. Beyond the code, I lead communities, advocate for women in STEM, and love bringing ideas to life through beautiful interfaces and intelligent systems.
+### The 311 Blind Spot
+*1st place · Databricks Hackathon at Queens College · September 2026*
 
----
+I led dashboard development for a four-person team studying NYC rodent complaints. We mapped complaints and closures by ZIP code so viewers could compare boroughs, spot clusters, and explore how closure patterns changed over time. We connected Databricks Genie so people could ask questions about the data in plain English.
 
-## ୨⎯ Achievements ⎯୧
-- 🥇 **Hackathon Winner** - Worked in teams to build winning full-stack web-applications
-- 💼 **SWE** Intern @ Headstarter + **Junior Web Developer** Intern @ MalterTech
-- 🌱 **Academic Leader** - President @ Girls Who Code | Info Officer @ ACM | Organizer @ STJ Hacks
-- 👩‍💻 **Fellowship Member** @ Rewriting the Code, ColorStack, Women Techmakers, and more
+### [SentimentScope](https://github.com/1aur/sentiment-scope)
+I fine-tuned DistilBERT for text classification with Hugging Face Transformers. I built the preprocessing, tokenization, training, and evaluation pipeline, then reviewed misclassified examples to understand where the model struggled.
 
----
+### [PawPrint AI](https://github.com/1aur/dog-breed-classifier)
+I compared pretrained VGG, AlexNet, and ResNet models on dog breed classification. I used PyTorch to build the data loaders, image preprocessing, training loops, and evaluation workflow.
 
-## ୨⎯ Tech Stack ⎯୧
+<details>
+<summary>More projects in applied AI and model evaluation</summary>
 
-### Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SCSS](https://img.shields.io/badge/SCSS-%23CD6799.svg?style=for-the-badge&logo=sass&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-%2300B4DB.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+**MindScribe AI** · My team prototyped a tool that transcribes spoken notes into a draft for clinical review. A reviewer can check the transcript and consult DSM-5 references before exporting a PDF.
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-%23282C34.svg?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Eclipse](https://img.shields.io/badge/Eclipse-2C2255?style=for-the-badge&logo=eclipse&logoColor=white)
+**Network intrusion detection** · I compared Naive Bayes, Decision Tree, and Random Forest on NSL-KDD. I tracked precision, recall, F1, accuracy, and runtime across different dataset sizes and difficulty levels.
 
-### AI & Machine Learning
-![MythoMist 7B](https://img.shields.io/badge/MythoMist%207B-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-1A202C?style=for-the-badge&logo=openai&logoColor=white)
+</details>
 
-### Design
-![Figma](https://img.shields.io/badge/Figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=canva&logoColor=white)
+## Engineering experience
 
----
+| Team | What I built |
+| --- | --- |
+| [Bukhari Lab](https://www.linkedin.com/posts/lauren-erodriguez_newposition-fullstackdevelopment-researchsoftwareengineering-activity-7479904599789867008-koM_) · 2026 | Built an n8n and Gemini workflow that routed research posts and infographics through human review. Modernized two research websites. |
+| IBM Research · 2025–26 | Updated OSCAL Compass compliance-trestle components for NIST SP 800-53 Rev. 5. Contributed schemas, scripts, documentation, and automated tests across **5+ pull requests**. |
+| MalterTech · 2025 | Built a Slack–Asana bot with Python, MongoDB, Lambda, and EventBridge. Automated weekly reporting for **10+ client teams**, cutting manual update time by **80%**. |
+| Headstarter · 2024 | Delivered **5 AI projects in 7 weeks** and helped turn Codetionary from a Discord bot into a web app. |
 
-## ୨⎯ Github Stats ⎯୧
+## Technical toolkit
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=1aur&show_icons=true&theme=tokyonight)](https://github.com/1aur)
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=1aur&layout=compact&theme=tokyonight)](https://github.com/1aur)
-[![trophy](https://github-profile-trophy.vercel.app/?username=1aur&theme=tokyonight&no-frame=true&row=1)](https://github.com/ryo-ma/github-profile-trophy)
+- **Languages** &nbsp; Python, SQL, R, Java, TypeScript, JavaScript
+- **Machine learning & analytics** &nbsp; PyTorch, Transformers, scikit-learn, pandas, NumPy, Databricks
+- **Web & data** &nbsp; React, Node.js, Flask, REST APIs, PostgreSQL, MySQL, MongoDB, Firestore
+- **Cloud & automation** &nbsp; AWS Lambda, EventBridge, Cloudflare, n8n, Git
 
+## GitHub activity
 
+<!-- stats:start -->
 
----
+| **[sentiment-scope](https://github.com/1aur/sentiment-scope)**<br>Jupyter Notebook · Source code ↗ | **[dog-breed-classifier](https://github.com/1aur/dog-breed-classifier)**<br>Python · Source code ↗ |
+| --- | --- |
 
-## ୨⎯ Resume ⎯୧
+![GitHub public activity, language distribution and contribution calendar](./dashboard.svg)
 
-[View My Resume!](https://github.com/1aur/1aur/raw/main/Lauren'sResume.pdf)
+The six languages shown are ranked by bytes across my public, non-forked repositories. PR counts cover public repositories across GitHub.
 
----
+**Latest pushes to my public projects**
 
-##  ୨⎯ Let's Connect! ⎯୧
+- 2026-08-29 · [bedrock-agentcore-support-chatbot](https://github.com/1aur/bedrock-agentcore-support-chatbot)
+- 2026-08-05 · [vibematch-applied-ai-system](https://github.com/1aur/vibematch-applied-ai-system)
+- 2025-11-30 · [sentiment-scope](https://github.com/1aur/sentiment-scope)
 
-- 🌐 [Portfolio Website](https://laurenrodriguez.dev)
-- 💌 [Email Me](mailto:laurenrodriguez.dev@gmail.com)
-- 💼 [LinkedIn](https://linkedin.com/in/lauren-erodriguez)
+<!-- stats:end -->
 
----
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=d7a7e9,e9c5e3,ffbfd9&height=120&section=footer"/>
-</p>
+[Explore my repositories](https://github.com/1aur?tab=repositories) · [View public pull requests](https://github.com/pulls?q=is%3Apr+author%3A1aur+is%3Apublic)
+
+## Community & writing
+
+I founded **St. John’s Hacks** and previously served as president of **Girls Who Code** at St. John’s. I now lead our Omicron Delta Kappa and CCPS Honors Society chapters and serve as graduate student chair for FBLA.
+
+- [6 Experiences That Helped Me Launch My Tech Career Before Graduation](https://www.stjohns.edu/news-media/johnnies-blog/tech-career-experiences-college) · St. John’s University
+- [The Summer I Said “Yes”](https://medium.com/@laurenrodriguez.dev/the-summer-i-said-yes-6eb54e2610cf) · Medium
+
+<details>
+<summary>Recognition, training & campus programs</summary>
+
+- Clare Boothe Luce Graduate Fellowship · Hispanic Scholarship Fund Scholar
+- Francine Boehrer Award for Extraordinary Service
+- First place in the AWS Jam Security Challenge, FBLA Technology & Computer Science Case Competition, and SJU ACM × Headstarter AI Hackathon
+- Microsoft Certified Azure AI Fundamentals · AWS AI & ML Scholars Program
+- Ambassador programs with Adobe, Canva, Base44, Microsoft, and Women in Data Science
+
+</details>
