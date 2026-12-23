@@ -1,13 +1,11 @@
-# Lauren Rodriguez
+# Hi, my name is Lauren Rodriguez!
 
 **Machine learning · Research software · Full-stack development**  
 New York City &nbsp; / &nbsp; [Portfolio](https://laurenrodriguez.dev) · [LinkedIn](https://www.linkedin.com/in/lauren-erodriguez/) · [Résumé](https://laurenrodriguez.dev/resume/Lauren-Rodriguez-Resume.pdf) · [Email](mailto:laurenrodriguez.dev@gmail.com)
 
 I’m pursuing an **M.S. in Artificial Intelligence & Data Science** at St. John’s University, expected May 2027. I graduated summa cum laude with my B.S. in Computer Science in May 2026.
 
-I like building software that lets people inspect what an automated system did. At Bukhari Lab, that meant giving researchers a chance to review AI-generated material before publication. For a NYC data project, it meant asking what a closed 311 ticket actually tells us about conditions on the street.
-
-**Next up** &nbsp; AI/ML Intern at **MS Transverse** · January 2027
+**Incoming** &nbsp; AI/ML Intern at **MS Transverse** · January 2027
 
 ## Selected projects
 
