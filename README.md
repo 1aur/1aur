@@ -54,32 +54,4 @@ I compared pretrained VGG, AlexNet, and ResNet models on dog breed classificatio
 
 ![GitHub public activity, language distribution and contribution calendar](./dashboard.svg)
 
-The six languages shown are ranked by bytes across my public, non-forked repositories. PR counts cover public repositories across GitHub.
-
-**Latest pushes to my public projects**
-
-- 2026-08-29 · [bedrock-agentcore-support-chatbot](https://github.com/1aur/bedrock-agentcore-support-chatbot)
-- 2026-08-05 · [vibematch-applied-ai-system](https://github.com/1aur/vibematch-applied-ai-system)
-- 2025-11-30 · [sentiment-scope](https://github.com/1aur/sentiment-scope)
-
 <!-- stats:end -->
-
-[Explore my repositories](https://github.com/1aur?tab=repositories) · [View public pull requests](https://github.com/pulls?q=is%3Apr+author%3A1aur+is%3Apublic)
-
-## Community & writing
-
-I founded **St. John’s Hacks** and previously served as president of **Girls Who Code** at St. John’s. I now lead our Omicron Delta Kappa and CCPS Honors Society chapters and serve as graduate student chair for FBLA.
-
-- [6 Experiences That Helped Me Launch My Tech Career Before Graduation](https://www.stjohns.edu/news-media/johnnies-blog/tech-career-experiences-college) · St. John’s University
-- [The Summer I Said “Yes”](https://medium.com/@laurenrodriguez.dev/the-summer-i-said-yes-6eb54e2610cf) · Medium
-
-<details>
-<summary>Recognition, training & campus programs</summary>
-
-- Clare Boothe Luce Graduate Fellowship · Hispanic Scholarship Fund Scholar
-- Francine Boehrer Award for Extraordinary Service
-- First place in the AWS Jam Security Challenge, FBLA Technology & Computer Science Case Competition, and SJU ACM × Headstarter AI Hackathon
-- Microsoft Certified Azure AI Fundamentals · AWS AI & ML Scholars Program
-- Ambassador programs with Adobe, Canva, Base44, Microsoft, and Women in Data Science
-
-</details>
